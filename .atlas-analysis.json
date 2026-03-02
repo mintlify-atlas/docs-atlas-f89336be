@@ -1,0 +1,126 @@
+{
+  "projectType": "sdk-library",
+  "projectName": "Full Moon",
+  "projectDescription": "A lossless Lua parser supporting Lua 5.1, 5.2, 5.3, 5.4, Luau, and CfxLua",
+  "theme": "palm",
+  "primaryColor": "#7B61FF",
+  "lightColor": "#A89DFF",
+  "darkColor": "#5B3FE8",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/lossless-parsing",
+              "concepts/ast-structure",
+              "concepts/tokenization",
+              "concepts/lua-versions"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/parsing-lua",
+              "guides/traversing-ast",
+              "guides/modifying-code",
+              "guides/visitors",
+              "guides/error-handling"
+            ]
+          },
+          {
+            "group": "Feature Support",
+            "pages": [
+              "features/lua-versions",
+              "features/luau",
+              "features/cfxlua"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Core Functions",
+            "pages": [
+              "api/parse",
+              "api/parse-fallible"
+            ]
+          },
+          {
+            "group": "AST",
+            "pages": [
+              "api/ast/overview",
+              "api/ast/ast",
+              "api/ast/block",
+              "api/ast/statement",
+              "api/ast/expression",
+              "api/ast/types"
+            ]
+          },
+          {
+            "group": "Tokenizer",
+            "pages": [
+              "api/tokenizer/overview",
+              "api/tokenizer/token",
+              "api/tokenizer/symbol",
+              "api/tokenizer/position"
+            ]
+          },
+          {
+            "group": "Visitors",
+            "pages": [
+              "api/visitors/visitor",
+              "api/visitors/visitor-mut"
+            ]
+          },
+          {
+            "group": "Utilities",
+            "pages": [
+              "api/node",
+              "api/lua-version",
+              "api/errors"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Lossless parsing that preserves comments, whitespace, and formatting",
+    "Support for multiple Lua versions (5.1, 5.2, 5.3, 5.4, Luau, CfxLua)",
+    "Complete AST representation with modification capabilities",
+    "Visitor pattern for traversing and transforming syntax trees",
+    "Robust tokenization with detailed error reporting",
+    "Fallible parsing with partial AST recovery"
+  ],
+  "publicApiSurface": [
+    "parse()",
+    "parse_fallible()",
+    "ast::Ast",
+    "ast::Block",
+    "ast::Stmt",
+    "ast::Expression",
+    "ast::LastStmt",
+    "tokenizer::Token",
+    "tokenizer::Symbol",
+    "tokenizer::TokenReference",
+    "visitors::Visitor",
+    "visitors::VisitorMut",
+    "node::Node",
+    "LuaVersion",
+    "Error",
+    "ast::punctuated::Punctuated"
+  ]
+}
